@@ -2,4 +2,9 @@
 Code snippets and modules
 
 ## Public modules
-Public modules have been published to PowerShell Gallery. The source code is in 'modules' directory.
+The following public modules have been published to PowerShell Gallery:
+
+- Utility Functions
+- WinRegistry
+
+The source code is in 'modules' directory.
